@@ -15,7 +15,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "badge_security": "Intégrité vérifiée · SHA-256 ({sha})",
         "safety_title": "Aide à la réflexion médicale — Le modèle peut faire des erreurs",
         "safety_body": (
-            "Ce modèle statistique (~97,1 % d'exactitude sur les tests) n'est pas infaillible : "
+            "Ce modèle statistique n'est pas infaillible : "
             "des faux positifs et des faux négatifs sont possibles. Utilisez ces probabilités pour "
             "nourrir votre réflexion clinique — ne lui confiez jamais le choix final, qui revient "
             "exclusivement au médecin."
@@ -115,7 +115,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "badge_security": "Integrity verified · SHA-256 ({sha})",
         "safety_title": "Decision support only — The model can make mistakes",
         "safety_body": (
-            "This statistical model (~97.1% test accuracy) is not infallible: false positives "
+            "This statistical model is not infallible: false positives "
             "and false negatives can still occur. Use these probabilities for insights to guide "
             "your analysis — never give the final decision to the AI, which belongs exclusively to the doctor."
         ),
@@ -214,7 +214,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "badge_security": "سلامة الملفات مؤكدة · SHA-256 ({sha})",
         "safety_title": "أداة مساعدة على التفكير الطبي — النموذج قد يخطئ",
         "safety_body": (
-            "هذا النموذج الإحصائي (بدقة اختبار ~97.1%) ليس معصومًا من الخطأ، فقد يقع في "
+            "هذا النموذج الإحصائي ليس معصومًا من الخطأ، فقد يقع في "
             "نتائج إيجابية أو سلبية خاطئة. استعمل هذه الاحتمالات للاستئناس بها في تحليلك الطبي "
             "— ولا تمنح القرار النهائي للذكاء الاصطناعي أبدًا، فالقرار الأخير يعود للطبيب حصرًا."
         ),
