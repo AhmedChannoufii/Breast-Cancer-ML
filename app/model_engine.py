@@ -334,7 +334,7 @@ def build_clinical_report_pdf(
     values: dict[str, int],
     result: dict[str, Any],
 ) -> bytes:
-    """Create a 1-page clinical A4 PDF report with prayer, Quranic verse, and advisory note."""
+    """Create a 1-page clinical A4 PDF report with results, criteria table, and advisory note."""
     clean_values = validate_patient_values(values)
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
     model_name = get_model_display_name(bundle, lang)
@@ -343,7 +343,6 @@ def build_clinical_report_pdf(
     text_align = "right" if is_rtl else "left"
     safety_border = "border-right: 3px solid #1D4ED8;" if is_rtl else "border-left: 3px solid #1D4ED8;"
     date_label = "التاريخ" if is_rtl else "Date"
-    verse_style = "font-style: normal;" if is_rtl else "font-style: italic;"
 
     tier_colors = {
         "high": ("#FEF2F2", "#DC2626"),
@@ -448,22 +447,7 @@ def build_clinical_report_pdf(
         </tbody>
       </table>
 
-      <div style="background: #F0FDFA; border: 1px solid #99F6E4; padding: 9px 12px; margin-bottom: 14px; text-align: center;">
-        <div style="font-size: 9px; font-weight: bold; color: #0F766E; margin-bottom: 4px;">
-          {html.escape(t(lang, "prayer_heading"))}
-        </div>
-        <div dir="rtl" style="font-size: 14px; color: #0F172A; margin-bottom: 4px;">
-          {html.escape(t(lang, "quran_arabic"))}
-        </div>
-        <div style="font-size: 9px; {verse_style} color: #334155; margin-bottom: 4px;">
-          {html.escape(t(lang, "quran_translation"))}
-        </div>
-        <div style="font-size: 9.5px; font-weight: bold; color: #0F766E;">
-          {html.escape(t(lang, "patient_prayer"))}
-        </div>
-      </div>
-
-      <div style="font-size: 8.5px; color: #64748B; text-align: center; padding-top: 4px;">
+      <div style="font-size: 8.5px; color: #64748B; text-align: center; padding-top: 8px;">
         {html.escape(t(lang, "report_signoff"))}
       </div>
     </div>
