@@ -1,4 +1,4 @@
-# Breast Cancer Wisconsin — Exploratory Analysis, PCA & Clinical Decision Support
+# Breast Cancer ML — Exploratory Analysis, Clinical Decision Support
 **Author:** Ahmed Channoufi
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://breast-cancer-ml-ipwptpxydd62rzmv2t7fy8.streamlit.app/)
