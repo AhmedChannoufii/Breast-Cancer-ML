@@ -32,3 +32,6 @@ py -3.12 -m streamlit run app/streamlit_app.py
 ## VS Code Environment
 - Notebooks `01_` to `03_`: **Bash (Linux)** kernel
 - Notebooks `04_` and `05_`: **Python 3.12** kernel (configured in `.vscode/settings.json`)
+
+## License & Disclaimer
+This project is licensed under the [MIT License](LICENSE). The Streamlit application is intended strictly as a clinical decision-support prototype and educational tool, not as an autonomous medical diagnostic system.
