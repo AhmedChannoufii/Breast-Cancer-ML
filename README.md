@@ -1,6 +1,10 @@
 # Breast Cancer Wisconsin — Exploratory Analysis, PCA & Clinical Decision Support
 **Author:** Ahmed Channoufi
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://breast-cancer-ml-ipwptpxydd62rzmv2t7fy8.streamlit.app/)
+
+**Live Web App:** https://breast-cancer-ml-ipwptpxydd62rzmv2t7fy8.streamlit.app/
+
 End-to-end Data Science & Machine Learning project built on the *Breast Cancer Wisconsin (Original)* dataset: Linux shell acquisition and data cleaning, Principal Component Analysis (manual NumPy vs. Scikit-learn), supervised classification benchmarking, and a multilingual (**English / Français / العربية**) Streamlit clinical decision-support application.
 
 ## Project Structure
