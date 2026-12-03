@@ -16,8 +16,7 @@ End-to-end Data Science & Machine Learning project built on the *Breast Cancer W
   1. `01_Dataset_Download_and_Exploration.ipynb` — Dataset download and initial inspection using Linux CLI tools (Bash)
   2. `02_Data_Quality_Analysis.ipynb` — Missing value (`?`) audit, column validation, and class distribution (Bash)
   3. `03_Data_Cleaning.ipynb` — Deduplication, invalid row filtering, median imputation, and final export (Bash)
-  4. `04_PCA_Manual_vs_Sklearn.ipynb` — Principal Component Analysis from scratch (NumPy) vs. Scikit-learn (`PCA`)
-  5. `05_Classification_ML.ipynb` — Model benchmarking (Logistic Regression, KNN, SVM, Decision Tree, Random Forest), 5-fold cross-validation, and model export to `models/`
+  4. `05_Classification_ML.ipynb` — Model benchmarking (Logistic Regression, KNN, SVM, Decision Tree, Random Forest), 5-fold cross-validation, and model export to `models/`
 - `models/`: Deployed inference artifacts
   - `scaler.joblib` — `StandardScaler` fitted on the training split
   - `logistic_regression.joblib` — `LogisticRegression` (97.12% test accuracy, 97.92% malignant recall)
@@ -35,7 +34,7 @@ py -3.12 -m streamlit run app/streamlit_app.py
 
 ## VS Code Environment
 - Notebooks `01_` to `03_`: **Bash (Linux)** kernel
-- Notebooks `04_` and `05_`: **Python 3.12** kernel (configured in `.vscode/settings.json`)
+- Notebook `05_`: **Python 3.12** kernel (configured in `.vscode/settings.json`)
 
 ## License & Disclaimer
 This project is licensed under the [MIT License](LICENSE). The Streamlit application is intended strictly as a clinical decision-support prototype and educational tool, not as an autonomous medical diagnostic system.
