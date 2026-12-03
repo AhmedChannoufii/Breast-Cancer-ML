@@ -390,12 +390,7 @@ if perf_expander.open:
     st.markdown(f"**{t(active_lang, 'cm_title')}**")
     st.dataframe(cm_df, alt=t(active_lang, "cm_alt"))
 
-# --- Spiritual support & Quranic verse ---
+# --- Patient recovery message ---
 with st.container(border=True):
     st.markdown(f"**{t(active_lang, 'prayer_heading')}**")
-    st.markdown(
-        f"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ  \n"
-        f"{t(active_lang, 'quran_arabic')}  \n"
-        f"*{t(active_lang, 'quran_translation')}*"
-    )
     st.caption(t(active_lang, "patient_prayer"))
