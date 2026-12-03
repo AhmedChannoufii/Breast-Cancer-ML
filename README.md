@@ -16,7 +16,7 @@ End-to-end Data Science & Machine Learning project built on the *Breast Cancer W
   1. `01_Dataset_Download_and_Exploration.ipynb` — Dataset download and initial inspection using Linux CLI tools (Bash)
   2. `02_Data_Quality_Analysis.ipynb` — Missing value (`?`) audit, column validation, and class distribution (Bash)
   3. `03_Data_Cleaning.ipynb` — Deduplication, invalid row filtering, median imputation, and final export (Bash)
-  4. `04_PCA_Manual_vs_Sklearn.ipynb` — Principal Component Analysis from scratch (NumPy) vs. Scikit-learn (`PCA`)
+  4. `04_PCA_Exploratory_Analysis.ipynb` — Exploratory Principal Component Analysis (NumPy implementation vs. Scikit-learn `PCA`)
   5. `05_Classification_ML.ipynb` — Model benchmarking (Logistic Regression, KNN, SVM, Decision Tree, Random Forest), 5-fold cross-validation, and model export to `models/`
 - `models/`: Deployed inference artifacts
   - `scaler.joblib` — `StandardScaler` fitted on the training split
