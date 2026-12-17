@@ -1,4 +1,4 @@
-"""OncoAssist — Bilingual (FR/EN) Clinical Cytology Decision Support App."""
+"""OncoAssist — Multilingual (FR/EN/AR) Educational Breast Cytology ML Demo."""
 
 import pandas as pd
 import streamlit as st
@@ -96,6 +96,7 @@ with st.sidebar:
             active_lang,
             "dataset_caption",
             total=bundle.n_total,
+            unique_ids=bundle.n_unique_ids,
             benign=bundle.n_benign,
             malignant=bundle.n_malignant,
         )
@@ -114,13 +115,13 @@ with col_lang:
         width="stretch",
     )
 
-active_lang = LANG_OPTIONS.get(st.session_state["lang_choice"], "fr")
+active_lang = LANG_OPTIONS.get(st.session_state["lang_choice"], "en")
 deployed_model_name = get_model_display_name(bundle, active_lang)
 
 with col_head:
     st.title(t(active_lang, "title"), icon=":material/biotech:")
     with st.container(horizontal=True):
-        st.badge(t(active_lang, "badge_medical"), icon=":material/medical_services:", color="blue")
+        st.badge(t(active_lang, "badge_educational"), icon=":material/school:", color="blue")
         st.badge(
             t(active_lang, "badge_model", model=deployed_model_name),
             icon=":material/neurology:",
@@ -376,8 +377,14 @@ perf_expander = st.expander(
 )
 if perf_expander.open:
     m = bundle.metrics
+    n_test = sum(sum(row) for row in m.confusion)
     with st.container(horizontal=True):
-        st.metric(t(active_lang, "val_acc"), f"{m.test_accuracy:.2f} %", border=True, height="stretch")
+        st.metric(
+            t(active_lang, "val_acc", n_test=n_test),
+            f"{m.test_accuracy:.2f} %",
+            border=True,
+            height="stretch",
+        )
         st.metric(t(active_lang, "val_recall"), f"{m.recall:.2f} %", border=True, height="stretch")
         st.metric(t(active_lang, "val_prec"), f"{m.precision:.2f} %", border=True, height="stretch")
         st.metric(t(active_lang, "val_cv"), f"{m.cv_test_accuracy:.2f} %", border=True, height="stretch")
@@ -387,7 +394,7 @@ if perf_expander.open:
         index=[t(active_lang, "cm_row_ben"), t(active_lang, "cm_row_mal")],
         columns=[t(active_lang, "cm_col_ben"), t(active_lang, "cm_col_mal")],
     )
-    st.markdown(f"**{t(active_lang, 'cm_title')}**")
+    st.markdown(f"**{t(active_lang, 'cm_title', n_test=n_test)}**")
     st.dataframe(cm_df, alt=t(active_lang, "cm_alt"))
 
 # --- Patient recovery message ---

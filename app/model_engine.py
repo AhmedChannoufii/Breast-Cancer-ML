@@ -173,6 +173,7 @@ class DiagnosticBundle:
     model_name_en: str
     sha256_short: str
     n_total: int
+    n_unique_ids: int
     n_benign: int
     n_malignant: int
     benign_means: np.ndarray
@@ -241,6 +242,7 @@ def load_deployed_model(models_dir: Path | str = DEFAULT_MODELS_DIR) -> Diagnost
         model_name_en=str(info["model_name_en"]),
         sha256_short=model_digest[:12],
         n_total=int(info["n_total"]),
+        n_unique_ids=int(info.get("n_unique_ids", info["n_total"])),
         n_benign=int(info["n_benign"]),
         n_malignant=int(info["n_malignant"]),
         benign_means=np.array(info["benign_means"], dtype=float),

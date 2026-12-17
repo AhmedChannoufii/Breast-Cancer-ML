@@ -2,10 +2,11 @@
   "model_name_fr": "Régression Logistique",
   "model_name_en": "Logistic Regression",
   "sha256": {
-    "scaler.joblib": "8d866ca7889471412cec72c1e2af9ffbbe3344f7e207a924fe86860ef611f5d1",
-    "logistic_regression.joblib": "3101432866b767f7e9ca88462d21b13a1f6bea977333fdc2c746786c1b4cf25f"
+    "scaler.joblib": "9157bf60ad53821b1bf1ffa3bcacd70db52f0f695066891b920f486015369a83",
+    "logistic_regression.joblib": "23305a7927045168d842dc92df2a25cb03e0fa5ad14987c66daffb94b5678287"
   },
   "n_total": 691,
+  "n_unique_ids": 645,
   "n_benign": 453,
   "n_malignant": 238,
   "benign_means": [
@@ -14,7 +15,7 @@
     1.4481236203090508,
     1.3686534216335542,
     2.1258278145695364,
-    1.3399558498896247,
+    1.3507972665148065,
     2.097130242825607,
     1.293598233995585,
     1.0640176600441502
@@ -25,26 +26,26 @@
     6.53781512605042,
     5.5966386554621845,
     5.277310924369748,
-    7.550420168067227,
+    7.6059322033898304,
     5.983193277310924,
     5.907563025210084,
     2.600840336134454
   ],
   "metrics": {
-    "test_accuracy": 97.12,
-    "precision": 94.0,
-    "recall": 97.92,
-    "f1": 95.92,
+    "test_accuracy": 94.89,
+    "precision": 92.0,
+    "recall": 93.88,
+    "f1": 92.93,
     "cv_train_accuracy": 96.89,
-    "cv_test_accuracy": 96.39,
+    "cv_test_accuracy": 96.81,
     "confusion": [
       [
-        88,
-        3
+        84,
+        4
       ],
       [
-        1,
-        47
+        3,
+        46
       ]
     ]
   }
